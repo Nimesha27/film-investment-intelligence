@@ -27,7 +27,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Historical greenlight score trends
 - Ranked greenlight candidates
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/Executive overview.png)
 
 ### 2. Financial & ROI Analysis
 
@@ -36,7 +36,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Interactive budget versus predicted revenue visualisation
 - Median expected ROI analysis
 
-![Financial and ROI Analysis](screenshots/financial_roi_analysis.png)
+![Financial and ROI Analysis](screenshots/Financial & ROI analysis.png)
 
 ### 3. Risk & Greenlight Decisions
 
@@ -45,7 +45,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Ranked candidate explorer
 - Market fit and loss probability analysis
 
-![Risk and Greenlight](screenshots/risk_greenlight.png)
+![Risk and Greenlight](screenshots/Risk & greenlight decisions.png)
 
 ### 4. Machine Learning Performance
 
@@ -54,7 +54,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Greenlight scoring methodology
 - Model assumptions and limitations
 
-![Machine Learning Performance](screenshots/model_performance.png)
+![Machine Learning Performance](screenshots/Machine learning performance.png)
 
 ## Technical Architecture
 
