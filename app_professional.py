@@ -146,7 +146,7 @@ def roi_chart(df, limit=10):
         st.info("No films with valid budget and scenario values match these filters.")
         return
     top["film"] = [f"{i+1}. {title}" for i, title in enumerate(top["title"])]
-    long = top.melt(id_vars="film", value_vars=list(ROI_LABELS), var_name="scenario", value_name="roi")
+   long = top[["film"] + list(ROI_LABELS)].melt(id_vars="film", value_vars=list(ROI_LABELS), var_name="scenario", value_name="roi")
     long["scenario"] = long["scenario"].map(ROI_LABELS)
     fig = px.bar(long, x="roi", y="film", color="scenario", orientation="h", barmode="group",
                  category_orders={"film": top["film"].tolist(), "scenario": list(ROI_COLORS)},
