@@ -45,7 +45,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Ranked candidate explorer
 - Market fit and loss probability analysis
 
-![Risk and Greenlight](screenshots/Risk & greenlight decisions.png)
+![Risk and Greenlight](screenshots/Risk%20%26%20greenlight%20decisions.png)
 
 ### 4. Machine Learning Performance
 
@@ -54,7 +54,7 @@ The dashboard analyses 4,850 historical film records and integrates revenue fore
 - Greenlight scoring methodology
 - Model assumptions and limitations
 
-![Machine Learning Performance](screenshots/Machine learning performance.png)
+![Machine Learning Performance](screenshots/Machine%20learning%20performance.png)
 
 ## Technical Architecture
 
